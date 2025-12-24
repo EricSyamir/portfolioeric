@@ -1,6 +1,13 @@
 # Configuration files with sensitive data
 config.js
 
+# Large files (videos, models)
+*.mp4
+*.pt
+*.pth
+*.h5
+*.pkl
+
 # OS files
 .DS_Store
 Thumbs.db
